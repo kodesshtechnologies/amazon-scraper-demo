@@ -1,0 +1,255 @@
+python: can't open file 'D:\\python_projects\\playwright-demo\\amazon.py': [Errno 2] No such file or directory
+python: can't open file 'D:\\python_projects\\playwright-demo\\amazon.py': [Errno 2] No such file or directory
+python: can't open file 'D:\\python_projects\\playwright-demo\\amazon.py': [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 1, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
+Traceback (most recent call last):
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 1, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
+Traceback (most recent call last):
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 1, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
+Traceback (most recent call last):
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 1, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Traceback (most recent call last):
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 1, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Traceback (most recent call last):
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 2, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+^CC:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+^CC:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+^CC:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Page 1: Total Collected — 16
+Page 2: Total Collected — 38
+Page 3: Total Collected — 54
+Page 4: Total Collected — 70
+Page 5: Total Collected — 86
+Page 6: Total Collected — 102
+Page 7: Total Collected — 118
+Page 8: Total Collected — 140
+Page 9: Total Collected — 156
+Page 10: Total Collected — 172
+Page 11: Total Collected — 188
+Page 12: Total Collected — 210
+Page 13: Total Collected — 226
+Page 14: Total Collected — 248
+Page 15: Total Collected — 270
+Page 16: Total Collected — 292
+Page 17: Total Collected — 308
+Page 18: Total Collected — 330
+Page 19: Total Collected — 346
+Page 20: Total Collected — 354
+No next page. Stopping.
+
+Saved 354 items to D:\python_projects\playwright-demo\scraping\data\amazon_results_2025-11-25_224804.xlsx
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Page 1: Total Collected — 22
+Page 2: Total Collected — 44
+Page 3: Total Collected — 60
+Page 4: Total Collected — 76
+Page 5: Total Collected — 92
+Page 6: Total Collected — 108
+Page 7: Total Collected — 130
+Page 8: Total Collected — 152
+Page 9: Total Collected — 168
+Page 10: Total Collected — 184
+Page 11: Total Collected — 200
+Page 12: Total Collected — 216
+Page 13: Total Collected — 232
+Page 14: Total Collected — 248
+Page 15: Total Collected — 264
+Page 16: Total Collected — 280
+Page 17: Total Collected — 296
+Page 18: Total Collected — 312
+Page 19: Total Collected — 328
+Page 20: Total Collected — 330
+No next page. Stopping.
+
+Saved 330 items to D:\python_projects\playwright-demo\scraping\data\amazon_results_2025-11-25_225306.xlsx
+Traceback (most recent call last):
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 20, in auto_cleanup
+    print(f"\U0001f5d1\ufe0f Deleted old file: {f.name}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 94, in <module>
+    scrape_amazon("laptop", limit=500)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 91, in scrape_amazon
+    auto_cleanup(DATA_DIR, keep=5)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\python_projects\playwright-demo\scraping\amazon.py", line 22, in auto_cleanup
+    print(f"\u274c Could not delete {f}: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Page 1: Total Collected — 22
+Page 2: Total Collected — 44
+Page 3: Total Collected — 66
+Page 4: Total Collected — 88
+Page 5: Total Collected — 104
+Page 6: Total Collected — 126
+Page 7: Total Collected — 148
+Page 8: Total Collected — 170
+Page 9: Total Collected — 186
+Page 10: Total Collected — 208
+Page 11: Total Collected — 224
+Page 12: Total Collected — 240
+Page 13: Total Collected — 262
+Page 14: Total Collected — 278
+Page 15: Total Collected — 294
+Page 16: Total Collected — 316
+Page 17: Total Collected — 338
+Page 18: Total Collected — 360
+Page 19: Total Collected — 376
+Page 20: Total Collected — 378
+No next page. Stopping.
+
+Saved 378 items to D:\python_projects\playwright-demo\scraping\data\amazon_results_2025-11-25_225806.xlsx
+Deleted old file: amazon_results_2025-11-25_163307.xlsx
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Page 1: Total Collected — 22
+Page 2: Total Collected — 38
+Page 3: Total Collected — 60
+Page 4: Total Collected — 82
+Page 5: Total Collected — 104
+Page 6: Total Collected — 120
+Page 7: Total Collected — 136
+Page 8: Total Collected — 152
+Page 9: Total Collected — 174
+Page 10: Total Collected — 196
+Page 11: Total Collected — 218
+Page 12: Total Collected — 234
+Page 13: Total Collected — 250
+Page 14: Total Collected — 266
+Page 15: Total Collected — 282
+Page 16: Total Collected — 298
+Page 17: Total Collected — 314
+Page 18: Total Collected — 330
+Page 19: Total Collected — 346
+Page 20: Total Collected — 348
+No next page. Stopping.
+
+Saved 348 items to D:\python_projects\playwright-demo\scraping\data\amazon_results_2025-11-25_230305.xlsx
+Deleted old file: amazon_results_2025-11-25_210301.xlsx
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Page 1: Total Collected — 16
+Page 2: Total Collected — 32
+Page 3: Total Collected — 48
+Page 4: Total Collected — 64
+Page 5: Total Collected — 80
+Page 6: Total Collected — 96
+Page 7: Total Collected — 112
+Page 8: Total Collected — 128
+Page 9: Total Collected — 144
+Page 10: Total Collected — 160
+Page 11: Total Collected — 176
+Page 12: Total Collected — 198
+Page 13: Total Collected — 214
+Page 14: Total Collected — 230
+Page 15: Total Collected — 246
+Page 16: Total Collected — 262
+Page 17: Total Collected — 284
+Page 18: Total Collected — 300
+Page 19: Total Collected — 316
+Page 20: Total Collected — 318
+No next page. Stopping.
+
+Saved 318 items to D:\python_projects\playwright-demo\scraping\data\amazon_results_2025-11-25_230805.xlsx
+Deleted old file: amazon_results_2025-11-25_224353.xlsx
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Page 1: Total Collected — 16
+Page 2: Total Collected — 32
+Page 3: Total Collected — 54
+Page 4: Total Collected — 70
+Page 5: Total Collected — 92
+Page 6: Total Collected — 108
+Page 7: Total Collected — 124
+Page 8: Total Collected — 140
+Page 9: Total Collected — 156
+Page 10: Total Collected — 172
+Page 11: Total Collected — 188
+Page 12: Total Collected — 204
+Page 13: Total Collected — 220
+Page 14: Total Collected — 242
+Page 15: Total Collected — 258
+Page 16: Total Collected — 274
+Page 17: Total Collected — 290
+Page 18: Total Collected — 312
+Page 19: Total Collected — 328
+Page 20: Total Collected — 336
+No next page. Stopping.
+
+Saved 336 items to D:\python_projects\playwright-demo\scraping\data\amazon_results_2025-11-26_101056.xlsx
+Deleted old file: amazon_results_2025-11-25_224804.xlsx
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Page 1: Total Collected — 16
+Page 2: Total Collected — 32
+Page 3: Total Collected — 54
+Page 4: Total Collected — 70
+Page 5: Total Collected — 86
+Page 6: Total Collected — 102
+Page 7: Total Collected — 118
+Page 8: Total Collected — 134
+Page 9: Total Collected — 150
+Page 10: Total Collected — 166
+Page 11: Total Collected — 182
+Page 12: Total Collected — 198
+Page 13: Total Collected — 214
+Page 14: Total Collected — 236
+Page 15: Total Collected — 252
+Page 16: Total Collected — 268
+Page 17: Total Collected — 284
+Page 18: Total Collected — 306
+Page 19: Total Collected — 322
+Page 20: Total Collected — 324
+No next page. Stopping.
+
+Saved 324 items to D:\python_projects\playwright-demo\scraping\data\amazon_results_2025-11-26_101311.xlsx
+Deleted old file: amazon_results_2025-11-25_225306.xlsx
+C:\Users\hp\AppData\Local\Programs\Python\Python314\python.exe
+Page 1: Total Collected — 16
+Page 2: Total Collected — 32
+Page 3: Total Collected — 54
+Page 4: Total Collected — 76
+Page 5: Total Collected — 98
+Page 6: Total Collected — 114
+Page 7: Total Collected — 130
+Page 8: Total Collected — 152
+Page 9: Total Collected — 168
+Page 10: Total Collected — 184
+Page 11: Total Collected — 200
+Page 12: Total Collected — 216
+Page 13: Total Collected — 238
+Page 14: Total Collected — 254
+Page 15: Total Collected — 270
+Page 16: Total Collected — 292
+Page 17: Total Collected — 308
+Page 18: Total Collected — 324
+Page 19: Total Collected — 340
+Page 20: Total Collected — 342
+No next page. Stopping.
+
+Saved 342 items to D:\python_projects\playwright-demo\scraping\data\amazon_results_2025-11-26_101806.xlsx
+Deleted old file: amazon_results_2025-11-25_225806.xlsx

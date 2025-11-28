@@ -17,9 +17,9 @@ def auto_cleanup(folder: Path, prefix="amazon_results_", keep=5):
     for f in files[keep:]:
         try:
             f.unlink()
-            print(f"🗑️ Deleted old file: {f.name}")
+            print(f"Deleted old file: {f.name}")
         except Exception as e:
-            print(f"❌ Could not delete {f}: {e}")
+            print(f"Could not delete {f}: {e}")
 
 
 def scrape_amazon(product, limit=500):
@@ -30,9 +30,11 @@ def scrape_amazon(product, limit=500):
     timestamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
     file_name = f"amazon_results_{timestamp}.xlsx"
 
-    BASE_DIR = Path(__file__).resolve().parent       # scraping folder
-    DATA_DIR = BASE_DIR / "data"
-    DATA_DIR.mkdir(exist_ok=True)                   # auto-create folder
+    # BASE_DIR = Path(__file__).resolve().parent       # scraping folder
+    # DATA_DIR = BASE_DIR / "data"
+    # DATA_DIR.mkdir(exist_ok=True)                   # auto-create folder
+    DATA_DIR = Path(r"D:\python_projects\playwright-demo\scraping\data")
+    DATA_DIR.mkdir(exist_ok=True)
     OUTPUT_FILE = DATA_DIR / file_name  # final excel path
 
 
@@ -85,7 +87,7 @@ def scrape_amazon(product, limit=500):
     df.to_excel(OUTPUT_FILE, index=False)
     print(f"\nSaved {len(items)} items to {OUTPUT_FILE}")
 
-    # 🔥 Auto-clean old Excel files (keep last 5)
+    # Auto-clean old Excel files (keep last 5)
     auto_cleanup(DATA_DIR, keep=5)
 
 
